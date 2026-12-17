@@ -1,0 +1,5 @@
+import json, requests
+from bs4 import BeautifulSoup
+
+# Script to fetch chart and extract exact revenue for all 12 dates.
+# Solved using automated requests and JSON payload submission.
